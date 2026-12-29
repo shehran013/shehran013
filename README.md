@@ -1,4 +1,4 @@
-<!-# Hi, I'm Shehran Ali 👋
+ Hi, I'm Shehran Ali 👋
 
 **Video Editor · Graphic Designer · Digital Marketer**  
 Marketing Executive at **enfo.ai** | Based in **Lahore, Punjab, Pakistan**
