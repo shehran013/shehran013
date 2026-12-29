@@ -14,6 +14,6 @@ Marketing Executive at **enfo.ai** | Based in **Lahore, Punjab, Pakistan**
 - 🌐 **Portfolio:** [shehran013.github.io/portfolio](https://shehran013.github.io/portfolio/)
 - 📧 **Email:** shehranali03@gmail.com
 - 📱 **WhatsApp:** [+92 345 3211451](https://wa.me/923453211451)-
-**shehran013/shehran013** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 
